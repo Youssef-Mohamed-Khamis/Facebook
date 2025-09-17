@@ -1,0 +1,11 @@
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/image/app_rounded_logo.png
+  branding: assets/image/meta_logo.png
+
+  android_12:
+    image: assets/image/app_rounded_logo.png
+    icon_background_color: "#ffffff"
+    branding: assets/image/meta_logo.png
+    image_dark: assets/image/app_rounded_logo.png
+    icon_background_color_dark: "#121212"
